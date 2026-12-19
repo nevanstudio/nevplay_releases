@@ -44,8 +44,7 @@
   <a href="https://nevplay-music.vercel.app/"><strong>ðŸŒ Official Website</strong></a> â€¢
   <a href="https://github.com/nevanstudio/nevplay_releases/releases"><strong>ðŸ“¦ All Releases</strong></a> â€¢
   <a href="https://ko-fi.com/nevanstudio"><strong>â˜• Tip on Ko-fi</strong></a> â€¢
-  <a href="https://discord.gg/XjPyUYPQYc"><strong>ðŸ’¬ Discord Community</strong></a> â€¢
-  <a href="https://t.me/NevPlaySupport"><strong>ðŸ“¢ Telegram Channel</strong></a>
+  <a href="https://github.com/nevanstudio/nevplay_releases/issues"><strong>ðŸ› Report Issue</strong></a>
 </p>
 
 </div>
@@ -180,9 +179,8 @@ NevPlay is architected with a strict **offline-first and privacy-respecting** de
 We continuously evolve NevPlay based on user feedback. Here is how you can connect with us:
 
 * **In-App Issue & Feature Reporter**: Go to **Settings â†’ Report Issue** directly inside the app to submit suggestions, bug reports, or feature requests with optional diagnostic info.
+* **GitHub Issues**: Open a bug report or feature request on [nevanstudio/nevplay_releases](https://github.com/nevanstudio/nevplay_releases/issues).
 * **Support / Tipping**: [ko-fi.com/nevanstudio](https://ko-fi.com/nevanstudio)
-* **Discord Community**: Join our official [NevPlay Discord Server](https://discord.gg/XjPyUYPQYc) to chat with fellow music lovers, discuss audio setups, and get early previews.
-* **Telegram Channel**: Subscribe to the [NevPlay Telegram Channel](https://t.me/NevPlaySupport) for release announcements, beta builds, and feature showcases.
 
 ---
 
